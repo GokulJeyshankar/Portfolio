@@ -1,0 +1,86 @@
+[
+    {
+        "name": "Selenium WebDriver",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg"
+    },
+    {
+        "name": "Playwright",
+        "icon": "https://img.icons8.com/color/48/000000/test-passed.png"
+    },
+    {
+        "name": "Java",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
+    },
+    {
+        "name": "Python",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+    },
+    {
+        "name": "TypeScript",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+    },
+    {
+        "name": "JavaScript",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+    },
+    {
+        "name": "TestNG",
+        "icon": "https://img.icons8.com/color/48/000000/test-tube.png"
+    },
+    {
+        "name": "Cucumber BDD",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cucumber/cucumber-plain.svg"
+    },
+    {
+        "name": "Appium",
+        "icon": "https://img.icons8.com/color/48/000000/smartphone-tablet.png"
+    },
+    {
+        "name": "REST API Testing",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg"
+    },
+    {
+        "name": "Postman",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg"
+    },
+    {
+        "name": "JMeter",
+        "icon": "https://img.icons8.com/color/48/000000/combo-chart.png"
+    },
+    {
+        "name": "JIRA",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg"
+    },
+    {
+        "name": "Git & GitHub",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
+    },
+    {
+        "name": "Maven",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg"
+    },
+    {
+        "name": "SQL",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
+    },
+    {
+        "name": "MongoDB",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
+    },
+    {
+        "name": "Allure Report",
+        "icon": "https://img.icons8.com/color/48/000000/statistics.png"
+    },
+    {
+        "name": "Agile & Scrum",
+        "icon": "https://img.icons8.com/color/48/000000/flow-chart.png"
+    },
+    {
+        "name": "HTML5",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+    },
+    {
+        "name": "CSS3",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+    }
+]

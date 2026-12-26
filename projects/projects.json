@@ -1,0 +1,41 @@
+[{
+  "name": "YEN ERP Test Automation Framework",
+  "desc": "End-to-end Playwright + TypeScript automation suite with 16+ test cases covering login, dashboard and navigation on a live ERP application. Uses Page Object Model with Allure, Excel and PDF reporters.",
+  "image": "cms.jpg",
+  "category": "automation",
+  "links": {
+    "view": "https://github.com/GokulJeyshankar/Expense-Testing",
+    "code": "https://github.com/GokulJeyshankar/Expense-Testing"
+  }
+},
+{
+  "name": "Selenium E-Commerce Automation",
+  "desc": "Automated login, search and checkout workflows using Selenium WebDriver with Java and TestNG. Data-driven testing with cross-browser validation plus Cucumber BDD scenarios.",
+  "image": "PT.jpg",
+  "category": "automation",
+  "links": {
+    "view": "https://github.com/GokulJeyshankar/SeleniumTraining",
+    "code": "https://github.com/GokulJeyshankar/SeleniumTraining"
+  }
+},
+{
+  "name": "Coin Collector Game",
+  "desc": "A browser-based arcade game built with HTML5, CSS3 and JavaScript featuring a player sprite, coin collection mechanics, score tracking and animated game states.",
+  "image": "car.jpg",
+  "category": "webgame",
+  "links": {
+    "view": "https://github.com/GokulJeyshankar/CoinCollectorGame",
+    "code": "https://github.com/GokulJeyshankar/CoinCollectorGame"
+  }
+},
+{
+  "name": "Selenium VMA Training",
+  "desc": "Repository for Selenium practice and VMA test scripts — reusable locators, waits, and page flows used while learning automation testing fundamentals.",
+  "image": "PT.jpg",
+  "category": "automation",
+  "links": {
+    "view": "https://github.com/GokulJeyshankar/SeleniumVMA",
+    "code": "https://github.com/GokulJeyshankar/SeleniumVMA"
+  }
+}
+]
